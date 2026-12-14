@@ -132,6 +132,7 @@
 
     'requirements': {
       title: 'Requirements',
+      keywords: ['requirement', 'requirements', 'medical', 'age', 'certification', 'certified', 'experience', 'swim', 'fitness', 'health', 'afraid', 'fear', 'nervous', 'anxiety', 'scared', 'worried', 'first time', 'beginner', 'never dived'],
       facts: {
         ageMinimums: {
           'Bubblemaker/Seal Team': 8,
@@ -144,7 +145,8 @@
         certification: 'Valid cert card for guided dives (PADI, SSI, NAUI accepted); Discover Scuba no cert needed; Juniors need certified adult buddy',
         swimming: 'Certification courses: 200m swim / 10 min float; Discover Scuba & Bubblemaker: basic water comfort',
         bring: ['Swimsuit', 'towel', 'reef-safe sunscreen'],
-        provided: ['mask', 'fins', 'BCD', 'regulator', 'wetsuit', 'tanks', 'weights', 'guide']
+        provided: ['mask', 'fins', 'BCD', 'regulator', 'wetsuit', 'tanks', 'weights', 'guide'],
+        fearAndAnxiety: 'It\'s completely normal to feel nervous! Many first-time divers feel afraid. Our Discover Scuba program is designed for beginners — no certification needed. You\'ll do a pool/classroom session first with an instructor, then one shallow open-water dive (max 12m) at a calm site like Fairlyland or Malgretoute. Instructors go at your pace, hold your hand if needed, and you can surface anytime. Thousands of nervous first-timers become certified divers with us. Talk to Chester — he\'s great at easing fears.'
       }
     },
 
@@ -507,6 +509,9 @@ Or tap one of the quick-reply buttons above!`;
       out += `\n✅ **Swimming**: ${kb.facts.swimming}\n`;
       out += `\n✅ **Bring**: ${kb.facts.bring.join(', ')}\n`;
       out += `\n✅ **We provide**: ${kb.facts.provided.join(', ')}`;
+      if (kb.facts.fearAndAnxiety) {
+        out += `\n\n💙 **Nervous or afraid?**: ${kb.facts.fearAndAnxiety}`;
+      }
     } else if (topic === 'about') {
       const f = kb.facts;
       out += `Action Adventure Divers — Family-run since ${f.founded} 🌊\n\n`;
