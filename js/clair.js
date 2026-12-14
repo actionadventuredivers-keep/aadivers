@@ -12,10 +12,10 @@
   const CONFIG = {
     // LLM API endpoint - configure for your Nemotron deployment
     // Options: NVIDIA NIM, self-hosted, or compatible OpenAI-format endpoint
-    llm: {
+      llm: {
       enabled: true,
       endpoint: 'https://integrate.api.nvidia.com/v1/chat/completions', // NVIDIA NIM endpoint
-      model: 'nvidia/nemotron-3-ultra',
+      model: 'nvidia/nemotron-3-ultra-550b-a55b',
       apiKey: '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',
       maxTokens: 512,
       temperature: 0.2, // Low for factual accuracy
