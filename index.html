@@ -580,7 +580,71 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <!-- ============ CLAIR VIRTUAL ASSISTANT ============ -->
+  <div class="clair-widget" id="clairWidget" aria-hidden="true">
+    <button class="clair-toggle" id="clairToggle" aria-label="Open Clair virtual assistant" aria-expanded="false" aria-controls="clairPanel">
+      <span class="clair-avatar" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="24" fill="var(--color-teal)" />
+          <path d="M16 24c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8" stroke="white" stroke-width="2" fill="none" />
+          <circle cx="24" cy="24" r="3" fill="white" />
+        </svg>
+      </span>
+      <span class="clair-badge" aria-live="polite" aria-hidden="true">1</span>
+      <span class="clair-label" aria-hidden="true">Ask Clair</span>
+    </button>
+
+    <div class="clair-panel" id="clairPanel" role="dialog" aria-modal="true" aria-label="Clair virtual assistant">
+      <div class="clair-header">
+        <div class="clair-header-avatar" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <circle cx="24" cy="24" r="24" fill="var(--color-teal)" />
+            <path d="M16 24c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8" stroke="white" stroke-width="2" fill="none" />
+            <circle cx="24" cy="24" r="3" fill="white" />
+          </svg>
+        </div>
+        <div class="clair-header-info">
+          <h3 class="clair-name">Clair</h3>
+          <span class="clair-status">Virtual Assistant &bull; Online</span>
+        </div>
+        <button class="clair-close" id="clairClose" aria-label="Close Clair">&times;</button>
+      </div>
+
+      <div class="clair-messages" id="clairMessages" role="log" aria-live="polite" aria-label="Conversation">
+        <div class="clair-message clair-message--bot">
+          <div class="clair-message-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="12" fill="var(--color-teal)" />
+              <path d="M8 12c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4" stroke="white" stroke-width="1.5" fill="none" />
+              <circle cx="12" cy="12" r="2" fill="white" />
+            </svg>
+          </div>
+          <div class="clair-message-content">
+            <p>Hi! I'm <strong>Clair</strong>, your Action Adventure Divers virtual assistant. I can help you with family packages, junior programs (Bubblemaker, Seal Team, Junior Open Water), pricing, booking, dive sites, and more. What would you like to know?</p>
+            <div class="clair-quick-replies">
+              <button class="clair-quick-btn" data-reply="family-packages">Family Packages</button>
+              <button class="clair-quick-btn" data-reply="junior-programs">Junior Programs (8+)</button>
+              <button class="clair-quick-btn" data-reply="pricing">Pricing & Calculator</button>
+              <button class="clair-quick-btn" data-reply="booking">Book a Dive</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="clair-input-area">
+        <form class="clair-form" id="clairForm" onsubmit="return false;">
+          <input type="text" class="clair-input" id="clairInput" placeholder="Ask me anything about diving in Soufrière..." autocomplete="off" aria-label="Your question" />
+          <button type="submit" class="clair-send" id="clairSend" aria-label="Send">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+        <p class="clair-disclaimer">Clair is an AI assistant. For medical, safety, or certification questions, please consult our PADI instructors directly.</p>
+      </div>
+    </div>
+  </div>
+
   <script src="js/calculator.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/clair.js" defer></script>
 </body>
 </html>
