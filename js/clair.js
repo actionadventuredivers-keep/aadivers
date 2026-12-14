@@ -16,7 +16,7 @@
       enabled: true,
       endpoint: 'https://integrate.api.nvidia.com/v1/chat/completions', // NVIDIA NIM endpoint
       model: 'nvidia/nemotron-3-ultra',
-      apiKey: '', // Set via CLAIR_API_KEY env var or configure here
+      apiKey: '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',
       maxTokens: 512,
       temperature: 0.2, // Low for factual accuracy
       topP: 0.9,
