@@ -1097,6 +1097,53 @@ html.js .team-card[data-reveal].in { animation-delay: calc(var(--i, 0) * 90ms); 
 
 .clair-message-content strong { color: inherit; }
 
+/* Typing indicator */
+.clair-typing .clair-message-content {
+  padding: 12px 16px;
+}
+
+.clair-typing-dots {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.clair-typing-dots span {
+  width: 7px;
+  height: 7px;
+  background: var(--aqua);
+  border-radius: 50%;
+  animation: clairTypingDot 1.4s ease-in-out infinite both;
+}
+
+.clair-typing-dots span:nth-child(1) { animation-delay: 0s; }
+.clair-typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+.clair-typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes clairTypingDot {
+  0%, 80%, 100% { transform: scale(0.8); opacity: 0.5; }
+  40% { transform: scale(1.2); opacity: 1; }
+}
+
+/* Markdown rendering in messages */
+.clair-message-content ul {
+  margin: 8px 0 0 18px;
+  padding: 0;
+  list-style: disc;
+}
+
+.clair-message-content li {
+  margin: 4px 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.clair-message-content br {
+  display: block;
+  margin: 4px 0;
+  content: "";
+}
+
 .clair-quick-replies {
   display: flex;
   flex-wrap: wrap;
